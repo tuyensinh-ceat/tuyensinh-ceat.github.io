@@ -1,133 +1,113 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Thông tin tuyển sinh và các chương trình đào tạo CEAT">
-  <title>Tuyển sinh CEAT | Đào tạo và phát triển</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuyển sinh CEAT | Đào tạo và phát triển</title>
+<meta name="description" content="Thông tin tuyển sinh, chương trình đào tạo ngắn hạn và dài hạn của CEAT.">
+<meta property="og:title" content="Tuyển sinh CEAT">
+<meta property="og:description" content="Xem chương trình, lịch khai giảng và đăng ký tư vấn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ceat.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">
-        <span class="brand-mark">C</span>
-        <span>CEAT <small>TUYỂN SINH & ĐÀO TẠO</small></span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
-      <nav class="nav" id="mainNav">
-        <a class="active" href="index.html">Trang chủ</a>
-        <a href="chuong-trinh.html">Chương trình đào tạo</a>
-        <a href="tuyen-sinh.html">Tuyển sinh</a>
-        <a href="tin-tuc.html">Tin tức</a>
-        <a href="hoi-dap.html">Hỏi đáp</a>
-        <a href="lien-he.html">Liên hệ</a>
-      </nav>
-    </div>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-content">
-        <span class="eyebrow">CEAT · CƠ HỘI HỌC TẬP MỚI</span>
-        <h1>Kiến thức hôm nay<br>Vững bước ngày mai</h1>
-        <p>
-          Cập nhật các chương trình đào tạo ngắn hạn,
-          dài hạn và thông tin tuyển sinh dành cho người học.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="chuong-trinh.html">Khám phá chương trình</a>
-          <a class="btn btn-outline" href="lien-he.html">Đăng ký tư vấn</a>
-        </div>
-      </div>
-    </section>
+<div id="site-header"></div>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow dark">CHƯƠNG TRÌNH ĐÀO TẠO</span>
-          <h2>Lựa chọn lộ trình phù hợp</h2>
-          <p>Nhiều chương trình học tập đáp ứng nhu cầu nâng cao kiến thức và phát triển nghề nghiệp.</p>
-        </div>
-        <div class="grid">
-          <article class="card">
-            <div class="card-icon">01</div>
-            <h3>Đào tạo ngắn hạn</h3>
-            <p>Các khóa học nghiệp vụ, chứng chỉ và kỹ năng chuyên môn.</p>
-            <a class="text-link" href="chuong-trinh.html#ngan-han">Xem chương trình →</a>
-          </article>
-          <article class="card">
-            <div class="card-icon">02</div>
-            <h3>Đào tạo dài hạn</h3>
-            <p>Các chương trình đào tạo trình độ đại học và văn bằng 2.</p>
-            <a class="text-link" href="chuong-trinh.html#dai-han">Xem chương trình →</a>
-          </article>
-          <article class="card">
-            <div class="card-icon">03</div>
-            <h3>Tư vấn tuyển sinh</h3>
-            <p>Hỗ trợ tìm hiểu chương trình, hồ sơ và quy trình đăng ký.</p>
-            <a class="text-link" href="lien-he.html">Liên hệ ngay →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light">
-      <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow dark">THÔNG TIN MỚI</span>
-          <h2>Tin tức tuyển sinh</h2>
-          <p>Cập nhật thông báo, lịch khai giảng và hoạt động đào tạo.</p>
-        </div>
-        <div class="grid">
-          <article class="card news-card">
-            <span class="tag">Tuyển sinh</span>
-            <h3>Thông báo tuyển sinh các chương trình đào tạo</h3>
-            <p>Thông tin chương trình, đối tượng và cách thức đăng ký.</p>
-            <a class="text-link" href="tin-tuc.html">Tìm hiểu thêm →</a>
-          </article>
-          <article class="card news-card">
-            <span class="tag">Đào tạo</span>
-            <h3>Các khóa học nâng cao nghiệp vụ</h3>
-            <p>Cập nhật những chương trình học tập đang được triển khai.</p>
-            <a class="text-link" href="tin-tuc.html">Tìm hiểu thêm →</a>
-          </article>
-          <article class="card news-card">
-            <span class="tag">Thông báo</span>
-            <h3>Hướng dẫn đăng ký và tư vấn hồ sơ</h3>
-            <p>Những thông tin cần biết trước khi đăng ký học.</p>
-            <a class="text-link" href="tuyen-sinh.html">Tìm hiểu thêm →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="container cta-inner">
-        <div>
-          <span class="eyebrow">BẮT ĐẦU HÀNH TRÌNH HỌC TẬP</span>
-          <h2>Bạn đang quan tâm chương trình nào?</h2>
-          <p>Liên hệ để được tư vấn thông tin tuyển sinh.</p>
-        </div>
-        <a class="btn btn-gold" href="lien-he.html">Đăng ký tư vấn</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
+<main>
+  <div class="hero">
+    <div class="wrap hero-grid">
       <div>
-        <h3>CEAT – TUYỂN SINH & ĐÀO TẠO</h3>
-        <p>Thông tin chương trình đào tạo và tuyển sinh.</p>
+        <h1>Kiến thức hôm nay, vững bước ngày mai</h1>
+        <p>Chương trình đào tạo ngắn hạn và dài hạn, hồ sơ rõ ràng, có tư vấn viên đồng hành từ lúc tìm hiểu đến khi nhập học.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="#dang-ky">Đăng ký tư vấn</a>
+          <a class="btn btn-line" href="#chuong-trinh">Xem chương trình</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="chuong-trinh.html">Chương trình đào tạo</a>
-        <a href="tin-tuc.html">Tin tức</a>
-        <a href="lien-he.html">Liên hệ</a>
-      </div>
+      <aside class="intake" id="khai-giang" aria-labelledby="ik-title">
+        <h2 id="ik-title">Khóa sắp khai giảng</h2>
+        <ul id="intakeList"></ul>
+        <a class="btn btn-main" href="tuyen-sinh.html" style="width:100%">Xem hồ sơ và học phí</a>
+      </aside>
     </div>
-    <div class="container copyright">© 2026 CEAT. Thông tin tuyển sinh và đào tạo.</div>
-  </footer>
-  <script src="assets/js/main.js"></script>
+  </div>
+
+  <section class="stats" aria-label="Số liệu nổi bật">
+    <div class="wrap"><div class="stats-grid" id="stats"></div></div>
+  </section>
+
+  <section id="chuong-trinh">
+    <div class="wrap">
+      <div class="head">
+        <h2>Chọn chương trình phù hợp với bạn</h2>
+        <p class="lead">Lọc theo hình thức đào tạo, xem nhanh thời gian, hình thức học và học phí.</p>
+      </div>
+      <div class="tabs" id="tabs" role="group" aria-label="Lọc chương trình"></div>
+      <div class="grid3" id="progList" data-limit="6"></div>
+      <p style="margin-top:24px"><a class="more" href="chuong-trinh.html">Xem tất cả chương trình</a></p>
+    </div>
+  </section>
+
+  <section class="alt" id="quy-trinh">
+    <div class="wrap">
+      <div class="head">
+        <h2>Đăng ký trong 4 bước</h2>
+        <p class="lead">Quy trình ngắn gọn, bạn có thể hoàn tất mà không cần đến trực tiếp ở bước đầu.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Tìm hiểu</h3><p>Chọn chương trình và nhận tư vấn qua điện thoại hoặc Zalo.</p></li>
+        <li><h3>Nộp hồ sơ</h3><p>Chuẩn bị giấy tờ theo danh sách và gửi trực tuyến hoặc trực tiếp.</p></li>
+        <li><h3>Xét tuyển</h3><p>CEAT kiểm tra hồ sơ và thông báo kết quả cho bạn.</p></li>
+        <li><h3>Nhập học</h3><p>Hoàn tất học phí, nhận lịch học và bắt đầu khóa học.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="vi-sao">
+    <div class="wrap">
+      <div class="head"><h2>Vì sao chọn CEAT</h2></div>
+      <div class="why" id="why"></div>
+    </div>
+  </section>
+
+  <section class="alt" id="tin-tuc">
+    <div class="wrap">
+      <div class="head row"><h2>Tin tức tuyển sinh</h2><a class="more" href="tin-tuc.html">Xem tất cả tin</a></div>
+      <div class="grid3" id="newsList"></div>
+    </div>
+  </section>
+
+  <section id="hoi-dap">
+    <div class="wrap">
+      <div class="head"><h2>Câu hỏi thường gặp</h2></div>
+      <div class="faq" id="faq"></div>
+      <p style="margin-top:20px"><a class="more" href="hoi-dap.html">Xem tất cả câu hỏi</a></p>
+    </div>
+  </section>
+
+  <section class="contact" id="dang-ky">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Nhận tư vấn miễn phí</h2>
+        <p class="lead">Để lại số điện thoại, tư vấn viên sẽ liên hệ lại trong giờ làm việc.</p>
+        <ul class="info"><li id="infoPhone"></li><li id="infoAddr"></li><li id="infoTime"></li></ul>
+      </div>
+      <form id="regForm" novalidate>
+        <label>Họ và tên <input name="name" autocomplete="name" required placeholder="Nguyễn Văn A"></label>
+        <label>Số điện thoại <input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="09xx xxx xxx"></label>
+        <label>Chương trình quan tâm <select name="program" id="progSelect"></select></label>
+        <label>Ghi chú (không bắt buộc) <textarea name="note" rows="3"></textarea></label>
+        <button class="btn btn-main" type="submit">Gửi đăng ký</button>
+        <p class="msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/site.js"></script>
 </body>
 </html>

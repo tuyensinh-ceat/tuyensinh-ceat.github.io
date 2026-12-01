@@ -1,0 +1,98 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: site
+    label: Thông tin chung
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - { name: notice_text, label: Thông báo trên cùng (để trống để ẩn), type: string }
+      - { name: notice_link_text, label: Chữ của liên kết thông báo, type: string }
+      - { name: notice_link, label: Địa chỉ liên kết thông báo, type: string }
+      - { name: hotline, label: Hotline, type: string }
+      - { name: zalo, label: Số Zalo, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: address, label: Địa chỉ, type: text }
+      - { name: hours, label: Giờ làm việc, type: string }
+      - { name: form_endpoint, label: Địa chỉ nhận form (Formspree), type: string }
+      - name: stats
+        label: Số liệu nổi bật
+        type: object
+        list: true
+        fields:
+          - { name: n, label: Con số, type: string }
+          - { name: t, label: Mô tả, type: string }
+      - name: why
+        label: Vì sao chọn CEAT
+        type: object
+        list: true
+        fields:
+          - { name: t, label: Tiêu đề, type: string }
+          - { name: d, label: Mô tả, type: text }
+
+  - name: programs
+    label: Chương trình đào tạo
+    type: file
+    path: data/programs.json
+    format: json
+    fields:
+      - name: items
+        label: Danh sách chương trình
+        type: object
+        list: true
+        fields:
+          - { name: type, label: Loại, type: select, options: { values: [ngan-han, dai-han] } }
+          - { name: name, label: Tên chương trình, type: string }
+          - { name: desc, label: Mô tả ngắn, type: text }
+          - { name: time, label: Thời gian, type: string }
+          - { name: mode, label: Hình thức học, type: string }
+          - { name: fee, label: Học phí, type: string }
+          - { name: link, label: Liên kết chi tiết, type: string }
+
+  - name: intakes
+    label: Khóa sắp khai giảng
+    type: file
+    path: data/intakes.json
+    format: json
+    fields:
+      - name: items
+        label: Danh sách khóa
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Tên khóa, type: string }
+          - { name: date, label: Ngày khai giảng, type: string }
+          - { name: hot, label: Sắp đủ chỗ, type: boolean }
+
+  - name: news
+    label: Tin tức trang chủ
+    type: file
+    path: data/news.json
+    format: json
+    fields:
+      - name: items
+        label: Bài viết
+        type: object
+        list: true
+        fields:
+          - { name: date, label: Ngày đăng, type: string }
+          - { name: title, label: Tiêu đề, type: string }
+          - { name: image, label: Ảnh, type: image }
+          - { name: link, label: Liên kết, type: string }
+
+  - name: faq
+    label: Hỏi đáp trang chủ
+    type: file
+    path: data/faq.json
+    format: json
+    fields:
+      - name: items
+        label: Câu hỏi
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Câu hỏi, type: string }
+          - { name: a, label: Trả lời, type: text }
