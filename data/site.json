@@ -1,0 +1,25 @@
+{
+  "notice_text": "Đang nhận hồ sơ khóa mới.",
+  "notice_link_text": "Xem lịch khai giảng",
+  "notice_link": "#khai-giang",
+  "hotline": "0900000000",
+  "zalo": "0900000000",
+  "email": "[email@ceat.vn]",
+  "address": "[Địa chỉ CEAT]",
+  "hours": "Thứ Hai – Thứ Bảy, 8:00 – 17:00",
+  "form_endpoint": "",
+  "stats": [
+    { "n": "[00]+", "t": "Chương trình đào tạo" },
+    { "n": "[0.000]+", "t": "Học viên đã theo học" },
+    { "n": "[00] năm", "t": "Kinh nghiệm đào tạo" },
+    { "n": "[00]%", "t": "Học viên hài lòng" }
+  ],
+  "why": [
+    { "t": "[Văn bằng, chứng chỉ rõ ràng]", "d": "[Nêu đơn vị cấp và giá trị sử dụng.]" },
+    { "t": "[Giảng viên giàu kinh nghiệm]", "d": "[Nêu số lượng hoặc lĩnh vực chuyên môn.]" },
+    { "t": "[Lịch học linh hoạt]", "d": "[Buổi tối, cuối tuần hoặc online.]" },
+    { "t": "[Hỗ trợ hồ sơ tận tình]", "d": "[Tư vấn viên đồng hành suốt quá trình.]" },
+    { "t": "[Học phí minh bạch]", "d": "[Công bố rõ, không phát sinh.]" },
+    { "t": "[Cơ sở vật chất]", "d": "[Phòng học, thực hành, thư viện.]" }
+  ]
+}

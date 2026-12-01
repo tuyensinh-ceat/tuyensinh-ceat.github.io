@@ -1,0 +1,5 @@
+{ "items": [
+  { "name": "[Tên khóa 1]", "date": "Khai giảng [dd/mm]", "hot": true },
+  { "name": "[Tên khóa 2]", "date": "Khai giảng [dd/mm]", "hot": false },
+  { "name": "[Tên khóa 3]", "date": "Khai giảng [dd/mm]", "hot": false }
+] }

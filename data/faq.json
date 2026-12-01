@@ -1,0 +1,6 @@
+{ "items": [
+  { "q": "[Hồ sơ đăng ký gồm những giấy tờ gì?]", "a": "[Liệt kê giấy tờ cần có.]" },
+  { "q": "[Học phí được đóng như thế nào?]", "a": "[Đóng một lần hay theo kỳ.]" },
+  { "q": "[Thời gian học trong tuần ra sao?]", "a": "[Ca học, số buổi mỗi tuần.]" },
+  { "q": "[Văn bằng, chứng chỉ có giá trị thế nào?]", "a": "[Đơn vị cấp và phạm vi sử dụng.]" }
+] }

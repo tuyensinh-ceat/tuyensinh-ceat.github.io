@@ -1,0 +1,5 @@
+{ "items": [
+  { "date": "[dd/mm/yyyy]", "title": "[Thông báo tuyển sinh các chương trình đào tạo]", "image": "", "link": "tin-tuc.html" },
+  { "date": "[dd/mm/yyyy]", "title": "[Lịch khai giảng các khóa nâng cao nghiệp vụ]", "image": "", "link": "tin-tuc.html" },
+  { "date": "[dd/mm/yyyy]", "title": "[Hướng dẫn đăng ký và chuẩn bị hồ sơ]", "image": "", "link": "tuyen-sinh.html" }
+] }

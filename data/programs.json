@@ -1,0 +1,103 @@
+{
+  "items": [
+    {
+      "type": "ngan-han",
+      "name": "Tin học cơ bản",
+      "desc": "Trang bị kiến thức và kỹ năng tin học ứng dụng.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "ngan-han",
+      "name": "Tin học MOS",
+      "desc": "Chương trình tin học văn phòng theo chuẩn MOS.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "ngan-han",
+      "name": "Môi giới bất động sản",
+      "desc": "Bồi dưỡng kiến thức và nghiệp vụ môi giới.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "ngan-han",
+      "name": "Sơ cấp nấu ăn",
+      "desc": "Đào tạo kiến thức và kỹ năng nghề nấu ăn.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "ngan-han",
+      "name": "Khai thác vận tải đường bộ",
+      "desc": "Bồi dưỡng kiến thức chuyên môn vận tải.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "ngan-han",
+      "name": "Chăm sóc sắc đẹp",
+      "desc": "Đào tạo kỹ năng chăm sóc mi và móng.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "ngan-han",
+      "name": "Đấu thầu cơ bản",
+      "desc": "Bồi dưỡng kiến thức nghiệp vụ đấu thầu.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "ngan-han",
+      "name": "Đấu thầu nâng cao",
+      "desc": "Nâng cao kiến thức và nghiệp vụ đấu thầu.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "dai-han",
+      "name": "Chăn nuôi",
+      "desc": "Chương trình đào tạo dài hạn từ 2–4 năm.",
+      "time": "2–4 năm",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "dai-han",
+      "name": "Đại học Luật",
+      "desc": "Chương trình đào tạo trình độ đại học.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    },
+    {
+      "type": "dai-han",
+      "name": "Văn bằng 2 Ngôn ngữ Anh",
+      "desc": "Chương trình đào tạo văn bằng thứ hai.",
+      "time": "",
+      "mode": "",
+      "fee": "",
+      "link": ""
+    }
+  ]
+}
