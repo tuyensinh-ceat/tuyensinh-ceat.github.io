@@ -1,5 +1,28 @@
-{ "items": [
-  { "date": "[dd/mm/yyyy]", "title": "[Thông báo tuyển sinh các chương trình đào tạo]", "image": "", "link": "tin-tuc.html" },
-  { "date": "[dd/mm/yyyy]", "title": "[Lịch khai giảng các khóa nâng cao nghiệp vụ]", "image": "", "link": "tin-tuc.html" },
-  { "date": "[dd/mm/yyyy]", "title": "[Hướng dẫn đăng ký và chuẩn bị hồ sơ]", "image": "", "link": "tuyen-sinh.html" }
-] }
+{
+  "items": [
+    {
+      "tag": "Tuyển sinh",
+      "title": "Thông báo tuyển sinh các chương trình đào tạo",
+      "desc": "Cập nhật thông tin chương trình và hướng dẫn đăng ký.",
+      "date": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "tag": "Đào tạo",
+      "title": "Thông tin các khóa học mới",
+      "desc": "Giới thiệu những chương trình học tập đang triển khai.",
+      "date": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "tag": "Thông báo",
+      "title": "Hướng dẫn hồ sơ tuyển sinh",
+      "desc": "Những nội dung cần chuẩn bị khi đăng ký học.",
+      "date": "",
+      "image": "",
+      "link": ""
+    }
+  ]
+}

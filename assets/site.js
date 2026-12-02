@@ -22,7 +22,7 @@
     const links = MENU.map(([h, t]) => `<a href="${h}"${h === page ? ' aria-current="page"' : ""}>${t}</a>`).join("");
     el.innerHTML = notice +
       `<header class="top"><div class="wrap bar">
-        <a class="brand" href="index.html">CEAT<small>Tuyển sinh và đào tạo</small></a>
+        <a class="brand" href="index.html"><span class="brand-mark">C</span><span class="brand-text"><b>CEAT</b><small>TUYỂN SINH &amp; ĐÀO TẠO</small></span></a>
         <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">☰</button>
         <nav class="menu" id="menu" aria-label="Menu chính">${links}<a class="btn btn-main" href="index.html#dang-ky">Đăng ký tư vấn</a></nav>
       </div></header>`;
@@ -57,11 +57,16 @@
       </nav>`;
   }
 
+  function newsHTML(n) {
+    const tag = n.link ? "a" : "div", href = n.link ? ` href="${esc(n.link)}"` : "";
+    return `<${tag} class="news"${href}>${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy">` : ""}<div class="body">${n.tag ? `<span class="chip">${esc(n.tag)}</span>` : ""}<h3>${esc(n.title)}</h3>${n.desc ? `<p>${esc(n.desc)}</p>` : ""}${n.date ? `<time>${esc(n.date)}</time>` : ""}</div></${tag}>`;
+  }
+
   function cardHTML(p) {
     const meta = [["Thời gian", p.time], ["Hình thức", p.mode], ["Học phí", p.fee]].filter(([, v]) => v)
       .map(([k, v]) => `<span>${k}: <b>${esc(v)}</b></span>`).join("");
     const cta = p.link ? `<a class="more" href="${esc(p.link)}">Xem chi tiết</a>` : '<a class="more" href="index.html#dang-ky">Đăng ký tư vấn</a>';
-    return `<article class="prog"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>${meta ? `<div class="meta">${meta}</div>` : ""}${cta}</article>`;
+    return `<article class="prog"><span class="chip">${p.type === "dai-han" ? "Dài hạn" : "Ngắn hạn"}</span><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>${meta ? `<div class="meta">${meta}</div>` : ""}${cta}</article>`;
   }
 
   function renderHome(site, programs, intakes, news, faq) {
@@ -74,8 +79,9 @@
     }
     if ($("intakeList")) $("intakeList").innerHTML = (intakes.items || []).map((i) =>
       `<li><div><b>${esc(i.name)}</b><span>${esc(i.date)}</span></div><em class="tag${i.hot ? " hot" : ""}">${i.hot ? "Sắp đủ chỗ" : "Đang nhận hồ sơ"}</em></li>`).join("");
-    if ($("newsList")) $("newsList").innerHTML = (news.items || []).slice(0, 3).map((n) =>
-      `<a class="news" href="${esc(n.link)}">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy">` : '<div class="ph">Ảnh bài viết</div>'}<div class="body"><time>${esc(n.date)}</time><h3>${esc(n.title)}</h3></div></a>`).join("");
+    if ($("newsList")) $("newsList").innerHTML = (news.items || []).slice(0, 3).map(newsHTML).join("");
+    if ($("newsAll")) $("newsAll").innerHTML = (news.items || []).map(newsHTML).join("");
+    if ($("faqAll")) $("faqAll").innerHTML = (faq.items || []).map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
     if ($("faq")) $("faq").innerHTML = (faq.items || []).slice(0, 6).map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
 
     const items = programs.items || [];
